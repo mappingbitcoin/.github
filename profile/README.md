@@ -4,7 +4,7 @@ open-source Bitcoin ecosystem directory built on OpenStreetMap, Nostr, and Web o
 
 [![Website](https://img.shields.io/badge/mappingbitcoin.com-F7931A?style=flat&logo=bitcoin&logoColor=white)](https://mappingbitcoin.com)
 [![API Docs](https://img.shields.io/badge/API_Docs-2D2D2D?style=flat&logo=readthedocs&logoColor=white)](https://mappingbitcoin.com/docs/api-reference)
-[![Nostr WoT](https://img.shields.io/badge/nostr--wot.com-8B5CF6?style=flat&logo=data:image/svg+xml;base64,&logoColor=white)](https://nostr-wot.com)
+[![Nostr WoT](https://img.shields.io/badge/nostr--wot.com-8B5CF6?style=flat&logo=shield&logoColor=white)](https://nostr-wot.com)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 ---
